@@ -1,0 +1,17 @@
+# Binaries
+/gator
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test cache
+*.test
+*.out
+
+# Editor / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
